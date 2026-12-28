@@ -1,0 +1,102 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Sora:wght@500;600&display=swap");
+:root{--preto:#0c0c0e;--grafite:#17171a;--branco:#fff;--gelo:#f4f3f0;--ouro:#c9a45c;--texto:#55555c}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{background:var(--gelo);color:var(--texto);font:400 1rem/1.65 Manrope,system-ui,sans-serif}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--ouro);outline-offset:3px}
+h1,h2,h3{line-height:1.15;letter-spacing:-.025em;color:var(--preto)}
+h1{font-size:clamp(2.4rem,6vw,4.6rem);font-weight:800}
+h2{font-size:clamp(1.9rem,4vw,2.8rem);margin-bottom:1rem}
+.container{width:min(1180px,100% - 2.5rem);margin-inline:auto}
+.section{padding-block:clamp(4rem,9vw,7rem)}
+.section-dark{background:var(--preto);color:#bdbdc3}
+.section-dark h2{color:var(--branco)}
+.skip-link{position:absolute;top:-10rem;left:1rem;z-index:50;background:var(--ouro);color:var(--preto);padding:.6rem 1rem}
+.skip-link:focus{top:1rem}
+
+.site-header{position:sticky;top:0;z-index:20;background:var(--preto);color:var(--branco);border-bottom:1px solid #2a2a2e}
+.header-inner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;min-height:4.75rem}
+.brand{font-weight:800;font-size:1.3rem;letter-spacing:.04em}
+.brand strong{color:var(--ouro)}
+.main-nav{display:flex;flex-wrap:wrap;gap:2rem;font-size:.93rem}
+.main-nav a:hover{color:var(--ouro)}
+.menu-toggle{display:none;background:none;border:1px solid #555;color:var(--branco);padding:.5rem 1rem;font:inherit;border-radius:4px}
+
+.btn{display:inline-block;padding:.85rem 1.6rem;border:1px solid var(--ouro);border-radius:4px;font:700 .95rem/1.3 Manrope,system-ui,sans-serif;text-align:center;cursor:pointer;transition:background .2s,color .2s}
+.btn-gold{background:var(--ouro);color:var(--preto)}
+.btn-gold:hover{background:#dbbb77}
+.btn-outline:hover{background:var(--ouro);color:var(--preto)}
+
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-block:1.5rem 2.5rem}
+.filters button{font:700 .9rem Manrope,sans-serif;padding:.6rem 1.3rem;border-radius:99px;border:1px solid #ccc8bd;background:var(--branco);color:var(--preto);cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--preto);color:var(--ouro);border-color:var(--preto)}
+.car-grid,.featured-grid{display:grid;gap:1.75rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,20rem),1fr))}
+.featured-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,26rem),1fr));margin-top:2rem}
+.car-card{display:flex;flex-direction:column;background:var(--branco);color:var(--texto);border-radius:8px;overflow:hidden}
+.car-card[hidden]{display:none}
+.section-dark .car-card{background:var(--grafite);color:#bdbdc3}
+.section-dark .car-card h3,.section-dark .car-price,.section-dark dd{color:var(--branco)}
+.car-card>img{width:100%;aspect-ratio:8/5;height:auto;object-fit:cover;background:var(--grafite)}
+.car-info{display:flex;flex-direction:column;flex:1;gap:.8rem;padding:1.4rem}
+.car-tag{align-self:flex-start;font-size:.75rem;font-weight:700;border:1px solid var(--ouro);border-radius:3px;padding:.1rem .6rem}
+.car-specs{display:flex;gap:2.5rem;border-block:1px solid rgb(128 128 128/.25);padding-block:.7rem}
+.car-specs dt{font-size:.75rem}
+.car-specs dd{font-weight:700;color:var(--preto)}
+.car-price{font-size:1.6rem;font-weight:800;color:var(--preto);margin-top:auto}
+.credito{font-size:.7rem;text-decoration:underline;opacity:.7}
+
+#sobre .container{display:grid;grid-template-columns:1fr 1.2fr;gap:3rem}
+#sobre p{font-size:1.15rem}
+#diferenciais{background:var(--branco)}
+.benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;margin-top:2rem}
+.benefits article{border-top:3px solid var(--ouro);padding-top:1.2rem}
+address{font-style:normal;margin-bottom:.5rem}
+.map{display:block;border:0;margin-top:1.5rem;border-radius:8px}
+.contact-link{color:var(--ouro);text-decoration:underline}
+.contact-form{display:grid;gap:.5rem;max-width:34rem;margin-top:2rem}
+.contact-form input,.contact-form textarea{width:100%;font:inherit;padding:.8rem 1rem;border-radius:4px;border:1px solid #38383e;background:var(--grafite);color:var(--branco);margin-bottom:.6rem}
+.site-footer{background:#050506;color:#999;padding-block:2rem 5.5rem;font-size:.85rem}
+.site-footer .container{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
+.whatsapp-float{position:fixed;right:1rem;bottom:1rem;z-index:30;background:#1fa855;color:#fff;font-weight:800;padding:.8rem 1.4rem;border-radius:99px;box-shadow:0 4px 14px rgb(0 0 0/.3)}
+
+@media(max-width:760px){
+  #sobre .container,.benefits{grid-template-columns:1fr;gap:1.5rem}
+  .main-nav{width:100%;flex-direction:column;gap:1rem;padding-bottom:1.25rem}
+  .js .menu-toggle{display:block}
+  .js .main-nav{display:none}
+  .js .main-nav.is-open{display:flex}
+  html:not(.js) .site-header{position:static}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* Tema escuro de showroom */
+body{background:#0b0b0d;color:#b4b4bc}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;font-weight:500;color:#fff}
+.section-dark,#diferenciais{background:radial-gradient(ellipse at top,#1d1d21,#0b0b0d 70%)}
+.site-header{background:rgb(11 11 13/.92);backdrop-filter:blur(10px)}
+.btn{border-radius:99px}
+.btn-outline{border-color:#55555c;color:#fff}
+.btn-outline:hover{border-color:var(--ouro)}
+
+.hero{position:relative;isolation:isolate;display:flex;align-items:center;min-height:min(44rem,88vh);background:var(--preto);color:#ddd;overflow:hidden}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgb(12 12 14/.95) 30%,rgb(12 12 14/.35))}
+.hero h1{max-width:15ch}
+.hero p{max-width:30rem;margin-block:1.5rem 2rem;font-size:1.15rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:1rem}
+.car-card,.benefits article{background:#17171a;color:#b4b4bc;border:1px solid #2b2b30;border-radius:14px;overflow:hidden}
+.car-card h3,.car-price,.car-specs dd{color:#fff}
+.filters button{background:#17171a;color:#fff;border-color:#44444a}
+.filters button[aria-pressed="true"]{background:#fff;color:#0b0b0d;border-color:#fff}
+.benefits img{width:100%;aspect-ratio:4/3;object-fit:cover;margin-bottom:1.2rem;filter:grayscale(1)}
+.benefits h3,.benefits p{padding-inline:1.3rem}
+.benefits p{padding-bottom:1.5rem}
+
+@media(max-width:760px){
+}
+@media(max-width:420px){
+  .container{width:calc(100% - 1.5rem)}
+}
+@media(min-width:1600px){html{font-size:18px}}

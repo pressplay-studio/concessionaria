@@ -1,0 +1,6 @@
+Coloque aqui os PNGs sem fundo, com estes nomes:
+bmw.png
+compass.png
+corolla.png
+civic.png
+sw4.png
